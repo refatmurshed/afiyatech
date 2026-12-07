@@ -1,0 +1,56 @@
+/* 404 */
+
+.error-page {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 50% 45%, rgba(145,190,78,.12), transparent 45%), #0b1009;
+    text-align: center;
+}
+
+.error-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 140px;
+    padding-bottom: 90px;
+}
+
+.error-code {
+    margin: 25px 0 5px;
+    color: var(--lime);
+    font: 700 clamp(100px, 20vw, 190px)/.9 var(--heading);
+    letter-spacing: -12px;
+    text-shadow: 0 0 70px rgba(185,237,101,.18);
+}
+
+.error-code span {
+    color: white;
+}
+
+.error-content h1 {
+    margin-top: 20px;
+    font: 600 clamp(35px, 5vw, 53px)/1.1 var(--heading);
+    letter-spacing: -2px;
+}
+
+.error-content p {
+    max-width: 450px;
+    margin: 17px auto 25px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.error-orbit {
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(185,237,101,.08);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    box-shadow: 0 0 0 55px rgba(185,237,101,.018), 0 0 0 110px rgba(185,237,101,.012);
+}

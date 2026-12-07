@@ -1,0 +1,173 @@
+
+[
+  {
+    "id": "ERP-001",
+    "number": "01",
+    "name": "Business Management System",
+    "category": "Business & ERP",
+    "meta": "BUSINESS MANAGEMENT",
+    "art_class": "art-erp",
+    "symbol": "▦",
+    "art_title": "BUSINESS\nCONTROL",
+    "description": "Connected tools for business operations, accounts and reporting.",
+    "overview_title": "One platform. Better visibility. Smarter operations.",
+    "overview": "A business management platform that brings important activities together in one organized workspace.",
+    "solution_type": "Custom Application",
+    "availability": "Discuss your requirements",
+    "featured": true,
+    "status": "published",
+    "features": [
+      {
+        "title": "Dashboard & Reporting",
+        "description": "Get an overview of business activity and performance."
+      },
+      {
+        "title": "Accounts & Transactions",
+        "description": "Organize income, expenses and financial records."
+      },
+      {
+        "title": "Inventory & Operations",
+        "description": "Keep product and operational information organized."
+      },
+      {
+        "title": "Customer Management",
+        "description": "Maintain customer information and relationships."
+      },
+      {
+        "title": "Access Management",
+        "description": "Structure access according to team responsibilities."
+      },
+      {
+        "title": "Business Insights",
+        "description": "Use organized records to support better decisions."
+      }
+    ],
+    "technologies": ["Laravel", "MySQL", "JavaScript"],
+    "live_url": ""
+  },
+  {
+    "id": "HMS-001",
+    "number": "02",
+    "name": "Hospital Management System",
+    "category": "Healthcare",
+    "meta": "HEALTHCARE",
+    "art_class": "art-hospital",
+    "symbol": "✚",
+    "art_title": "CARE\nCONNECTED",
+    "description": "A digital foundation for patient and hospital workflows.",
+    "overview_title": "Connected healthcare. Organized operations.",
+    "overview": "A hospital management solution designed to organize patient information, appointments and daily hospital operations.",
+    "solution_type": "Healthcare Application",
+    "availability": "Discuss your requirements",
+    "featured": true,
+    "status": "published",
+    "features": [
+      {"title": "Patient Management", "description": "Organize patient records and information."},
+      {"title": "Doctor Management", "description": "Manage doctors and their schedules."},
+      {"title": "Appointment Management", "description": "Organize appointments and consultations."},
+      {"title": "Billing & Payments", "description": "Manage billing and payment records."}
+    ],
+    "technologies": ["Laravel", "MySQL", "JavaScript"],
+    "live_url": ""
+  },
+  {
+    "id": "AI-001",
+    "number": "03",
+    "name": "AI Business Assistant",
+    "category": "AI & Automation",
+    "meta": "ARTIFICIAL INTELLIGENCE",
+    "art_class": "art-ai",
+    "symbol": "✳",
+    "art_title": "INTELLIGENT\nASSISTANCE",
+    "description": "Intelligent assistance for everyday business activities.",
+    "overview_title": "Smarter workflows with intelligent assistance.",
+    "overview": "An AI-powered assistant concept designed to help businesses organize information and automate repetitive activities.",
+    "solution_type": "AI Application",
+    "availability": "Discuss your requirements",
+    "featured": true,
+    "status": "published",
+    "features": [
+      {"title": "AI Chat Assistant", "description": "Interact with an intelligent business assistant."},
+      {"title": "Information Processing", "description": "Organize and summarize business information."},
+      {"title": "Task Assistance", "description": "Support repetitive everyday tasks."},
+      {"title": "Workflow Automation", "description": "Improve operational efficiency with automation."}
+    ],
+    "technologies": ["AI", "Python", "JavaScript"],
+    "live_url": ""
+  },
+  {
+    "id": "PMS-001",
+    "number": "04",
+    "name": "Pharmacy Management Platform",
+    "category": "Pharmacy & Medicine",
+    "meta": "PHARMACY & MEDICINE",
+    "art_class": "art-pharmacy",
+    "symbol": "⚕",
+    "art_title": "MEDICINE\nMANAGEMENT",
+    "description": "Medicine inventory, product information and order workflows.",
+    "overview_title": "Better medicine management. Smarter operations.",
+    "overview": "A pharmacy platform concept for managing medicine inventory, product details, orders and stock.",
+    "solution_type": "Pharmacy Application",
+    "availability": "Discuss your requirements",
+    "featured": false,
+    "status": "published",
+    "features": [
+      {"title": "Medicine Inventory", "description": "Organize medicine information and stock."},
+      {"title": "Order Management", "description": "Manage customer orders and fulfillment."},
+      {"title": "Stock Management", "description": "Monitor stock levels and availability."},
+      {"title": "Product Information", "description": "Maintain medicine details and pricing."}
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript"],
+    "live_url": ""
+  },
+  {
+    "id": "VOT-001",
+    "number": "05",
+    "name": "Digital Voting Platform",
+    "category": "Voting & Election",
+    "meta": "VOTING & ELECTION",
+    "art_class": "art-voting",
+    "symbol": "◉",
+    "art_title": "DIGITAL\nDEMOCRACY",
+    "description": "Structured voter management and election administration.",
+    "overview_title": "Organized elections through digital technology.",
+    "overview": "A digital election platform concept for managing voters, election activities and administrative workflows.",
+    "solution_type": "Election Management Application",
+    "availability": "Discuss your requirements",
+    "featured": false,
+    "status": "published",
+    "features": [
+      {"title": "Voter Management", "description": "Maintain structured voter information."},
+      {"title": "Election Management", "description": "Organize election activities."},
+      {"title": "Voting Administration", "description": "Manage voting workflows."},
+      {"title": "Results & Reporting", "description": "Organize election results and reports."}
+    ],
+    "technologies": ["Laravel", "MySQL", "JavaScript"],
+    "live_url": ""
+  },
+  {
+    "id": "ECOM-001",
+    "number": "06",
+    "name": "E-commerce Platform",
+    "category": "E-commerce",
+    "meta": "E-COMMERCE",
+    "art_class": "art-commerce",
+    "symbol": "◇",
+    "art_title": "MODERN\nCOMMERCE",
+    "description": "A digital storefront and management experience for online business.",
+    "overview_title": "A connected experience for online commerce.",
+    "overview": "An e-commerce platform concept for managing products, customers, orders and online business operations.",
+    "solution_type": "E-commerce Application",
+    "availability": "Discuss your requirements",
+    "featured": false,
+    "status": "published",
+    "features": [
+      {"title": "Product Management", "description": "Manage products and catalog information."},
+      {"title": "Order Management", "description": "Organize customer orders."},
+      {"title": "Customer Management", "description": "Maintain customer records."},
+      {"title": "Sales Reporting", "description": "Review sales and business activity."}
+    ],
+    "technologies": ["Laravel", "MySQL", "JavaScript"],
+    "live_url": ""
+  }
+]

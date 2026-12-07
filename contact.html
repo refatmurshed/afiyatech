@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1009"><title>Contact | AfiyaTech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="header" id="header"><div class="container nav-wrap">
+    <a href="index.html" class="logo"><span class="logo-mark">A</span><span>Afiya<span class="logo-light">Tech</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav"><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About Us</a><a href="contact.html" class="nav-cta active">Let's Talk <span>↗</span></a></nav>
+</div></header>
+
+<main>
+<section class="inner-hero"><div class="container">
+    <span class="section-kicker">CONTACT AFIYATECH</span>
+    <h1>Let's talk about<br><span class="gradient-text">what's possible.</span></h1>
+    <p>Have a project, a business challenge or an idea? Tell us a little about it. We'd love to hear from you.</p>
+    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span> Contact</div>
+</div></section>
+
+<section class="section"><div class="container contact-layout">
+    <div class="contact-info">
+        <span class="section-kicker">GET IN TOUCH</span>
+        <h2>Start a conversation.<br><span class="gradient-text">Start something new.</span></h2>
+        <p>Share your requirements, ask a question or simply tell us what you have in mind. We'll be glad to connect.</p>
+
+        <div class="contact-method">
+            <span class="contact-method-icon">✉</span>
+            <div><small>EMAIL US</small><a href="mailto:afiyatech2000@gmail.com">afiyatech2000@gmail.com</a></div>
+        </div>
+        <div class="contact-method">
+            <span class="contact-method-icon">↗</span>
+            <div><small>PROJECT ENQUIRIES</small><b>Software, AI & Digital Solutions</b></div>
+        </div>
+        <div class="contact-note">Tell us what you want to achieve. We'll take it from there.</div>
+    </div>
+
+    <div class="contact-form-panel">
+        <h3>Tell us about your project</h3>
+        <p>Fill in the details below to prepare an enquiry email.</p>
+        <form id="contactForm">
+            <div class="form-row">
+                <label>Your name<input type="text" id="contactName" placeholder="Enter your name" required></label>
+                <label>Email address<input type="email" id="contactEmail" placeholder="you@example.com" required></label>
+            </div>
+            <label>What do you need?
+                <select id="contactService" required>
+                    <option value="">Select a service</option>
+                    <option>Custom Software Development</option>
+                    <option>Business & ERP Software</option>
+                    <option>AI & Automation</option>
+                    <option>Website Design & Development</option>
+                    <option>IT Consulting & Support</option>
+                    <option>Other / Not Sure Yet</option>
+                </select>
+            </label>
+            <label>Tell us about your project<textarea id="contactMessage" rows="5" placeholder="Briefly describe your idea or requirements..." required></textarea></label>
+            <button type="submit" class="btn btn-primary form-submit">Prepare Email <span>↗</span></button>
+            <div id="formMessage" class="form-message" aria-live="polite"></div>
+            <small class="form-disclaimer">Your email application will open with your enquiry prepared. Nothing is stored on this website.</small>
+        </form>
+    </div>
+</div></section>
+</main>
+
+<footer class="footer"><div class="container"><div class="footer-main">
+    <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">A</span><span>Afiya<span class="logo-light">Tech</span></span></a><p>Ideas to Intelligent Software.<br>Building meaningful digital experiences.</p><a href="mailto:afiyatech2000@gmail.com" class="footer-email">afiyatech2000@gmail.com</a></div>
+    <div class="footer-column"><h4>EXPLORE</h4><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div>
+    <div class="footer-column"><h4>COMPANY</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="contact.html">Start a Project</a></div>
+    <div class="footer-column"><h4>OUR FOCUS</h4><span>Business Software</span><span>AI & Automation</span><span>Digital Solutions</span><span>Technology Consulting</span></div>
+</div><div class="footer-bottom"><span>© <span id="year"></span> AfiyaTech. All rights reserved.</span><span>Ideas to Intelligent Software.</span></div></div></footer>
+<script src="js/main.js"></script>
+</body>
+</html>

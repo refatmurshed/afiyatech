@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1009">
+    <meta name="description" content="Explore AfiyaTech software solutions across different industries.">
+    <title>Software Solutions | AfiyaTech</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header" id="header">
+    <div class="container nav-wrap">
+        <a href="index.html" class="logo">
+            <span class="logo-mark">A</span>
+            <span>Afiya<span class="logo-light">Tech</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Home</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="services.html">Services</a>
+            <a href="softwares.html" class="active">Softwares</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="nav-cta">Let's Talk <span>↗</span></a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="inner-hero">
+    <div class="container">
+        <span class="section-kicker">AFIYATECH SOFTWARE LIBRARY</span>
+        <h1>Software for<br><span class="gradient-text">real-world challenges.</span></h1>
+        <p>Explore software solutions, digital platforms and intelligent applications designed for different industries.</p>
+        <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>/</span> Softwares
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">EXPLORE SOFTWARES</span>
+                <h2>Find the right<br><span class="gradient-text">digital solution.</span></h2>
+            </div>
+            <p id="softwareCount">Loading software collection...</p>
+        </div>
+
+        <div class="software-toolbar">
+            <input
+                type="search"
+                id="softwareSearch"
+                placeholder="Search software..."
+                aria-label="Search software"
+            >
+
+            <select id="softwareCategory" aria-label="Filter by category">
+                <option value="all">All Categories</option>
+            </select>
+        </div>
+
+        <div class="portfolio-grid" id="softwareGrid">
+            <p>Loading software...</p>
+        </div>
+
+        <div id="softwareEmpty" class="software-empty" hidden>
+            No software found. Try another search or category.
+        </div>
+
+        <div class="software-pagination" id="softwarePagination"></div>
+
+        <div class="portfolio-note">
+            <span class="pulse-dot"></span>
+            Our software library is growing. More solutions will be added over time.
+        </div>
+
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <div class="cta-panel">
+            <span class="section-kicker">HAVE A PROJECT IN MIND?</span>
+            <h2>Let's create your<br><span class="gradient-text">next success story.</span></h2>
+            <p>Tell us what you want to build. We'll help turn your idea into a practical digital solution.</p>
+            <a href="contact.html" class="btn btn-primary">Discuss a Project <span>↗</span></a>
+            <span class="cta-decoration">A.</span>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-mark">A</span>
+                    <span>Afiya<span class="logo-light">Tech</span></span>
+                </a>
+                <p>Ideas to Intelligent Software.<br>Building meaningful digital experiences.</p>
+                <a href="mailto:afiyatech2000@gmail.com" class="footer-email">afiyatech2000@gmail.com</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="solutions.html">Solutions</a>
+                <a href="services.html">Services</a>
+                <a href="softwares.html">Softwares</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>COMPANY</h4>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html">Start a Project</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>OUR FOCUS</h4>
+                <span>Business Software</span>
+                <span>AI & Automation</span>
+                <span>Digital Solutions</span>
+                <span>Technology Consulting</span>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> AfiyaTech. All rights reserved.</span>
+            <span>Ideas to Intelligent Software.</span>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/softwares.js"></script>
+
+</body>
+</html>

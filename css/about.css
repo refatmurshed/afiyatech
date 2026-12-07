@@ -1,0 +1,289 @@
+/* ABOUT */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.about-visual {
+    position: relative;
+    min-height: 390px;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid rgba(185,237,101,.2);
+    border-radius: 15px;
+    background: radial-gradient(circle at center, #283c1e, #111a0e 72%);
+}
+
+.about-orbit {
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(185,237,101,.2);
+    border-radius: 50%;
+}
+
+.about-orbit-one {
+    transform: rotateX(65deg) rotate(30deg);
+}
+
+.about-orbit-two {
+    width: 190px;
+    height: 190px;
+    transform: rotateX(65deg) rotate(-35deg);
+}
+
+.about-monogram {
+    position: relative;
+    z-index: 2;
+    color: var(--lime);
+    font: 700 145px var(--heading);
+    text-shadow: 0 0 65px rgba(185,237,101,.3);
+}
+
+.about-monogram span {
+    color: white;
+}
+
+.about-visual-caption {
+    position: absolute;
+    bottom: 25px;
+    color: #a7bb91;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.about-copy h2 {
+    margin: 17px 0 23px;
+    font: 600 clamp(34px, 4vw, 47px)/1.15 var(--heading);
+    letter-spacing: -2px;
+}
+
+.about-copy p {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.about-values-section {
+    background: #10170e;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 13px;
+}
+
+.value-card {
+    min-height: 190px;
+    padding: 23px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: #151f12;
+}
+
+.value-card > span {
+    color: var(--lime);
+    font-size: 11px;
+}
+
+.value-card h3 {
+    margin-top: 24px;
+    font: 600 16px var(--heading);
+}
+
+.value-card p {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.focus-panel {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: linear-gradient(120deg, #172315, #10170f);
+}
+
+.focus-panel h2 {
+    margin-top: 15px;
+    font: 600 36px/1.15 var(--heading);
+    letter-spacing: -1.5px;
+}
+
+.focus-panel p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* CONTACT */
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    align-items: start;
+    gap: 65px;
+}
+
+.contact-info h2 {
+    margin-top: 18px;
+    font: 600 clamp(34px, 4vw, 46px)/1.15 var(--heading);
+    letter-spacing: -2px;
+}
+
+.contact-info > p {
+    margin-top: 19px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.contact-method-icon {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(185,237,101,.22);
+    border-radius: 10px;
+    background: rgba(185,237,101,.07);
+    color: var(--lime);
+    font-size: 20px;
+}
+
+.contact-method small,
+.contact-method a,
+.contact-method b {
+    display: block;
+}
+
+.contact-method small {
+    margin-bottom: 6px;
+    color: #87947e;
+    font-size: 9px;
+    letter-spacing: 1.3px;
+}
+
+.contact-method a,
+.contact-method b {
+    color: #e2eadb;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.contact-method a:hover {
+    color: var(--lime);
+}
+
+.contact-note {
+    margin-top: 35px;
+    padding: 17px;
+    border-left: 2px solid var(--lime);
+    background: rgba(185,237,101,.04);
+    color: #aab69f;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.contact-form-panel {
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: linear-gradient(145deg, #172116, #10170f);
+}
+
+.contact-form-panel h3 {
+    font: 600 23px var(--heading);
+}
+
+.contact-form-panel > p {
+    margin: 9px 0 25px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.contact-form-panel form,
+.contact-form-panel label {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.contact-form-panel form {
+    gap: 17px;
+}
+
+.contact-form-panel label {
+    color: #cbd5c2;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+}
+
+.contact-form-panel input,
+.contact-form-panel select,
+.contact-form-panel textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 14px;
+    border: 1px solid rgba(205,235,180,.15);
+    border-radius: 7px;
+    outline: none;
+    background: #0e160c;
+    color: var(--white);
+    font: 400 12px var(--font);
+}
+
+.contact-form-panel input:focus,
+.contact-form-panel select:focus,
+.contact-form-panel textarea:focus {
+    border-color: rgba(185,237,101,.6);
+    box-shadow: 0 0 0 3px rgba(185,237,101,.07);
+}
+
+.contact-form-panel input::placeholder,
+.contact-form-panel textarea::placeholder {
+    color: #687561;
+}
+
+.contact-form-panel textarea {
+    resize: vertical;
+}
+
+.form-submit {
+    border: 0;
+    cursor: pointer;
+}
+
+.form-disclaimer {
+    color: #87947e;
+    font-size: 10px;
+    line-height: 1.6;
+}
+
+.form-message {
+    color: var(--lime);
+    font-size: 11px;
+}
