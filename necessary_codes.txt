@@ -1,0 +1,5 @@
+Git push
+
+git add .
+git commit -m "Update website logo and favicon"
+git push origin main

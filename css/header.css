@@ -43,6 +43,14 @@
     color: var(--lime);
 }
 
+.logo-img {
+    height: 42px;
+    width: auto;
+    max-width: 180px;
+    object-fit: contain;
+    display: block;
+}
+
 .nav {
     display: flex;
     align-items: center;
@@ -483,3 +491,4 @@
 @keyframes rotate {
     to { transform: rotate(360deg); }
 }
+
