@@ -1,4 +1,3 @@
-
 const SOFTWARES_URL = "data/demos.json";
 
 const softwareGrid = document.getElementById("softwareGrid");
@@ -12,7 +11,10 @@ const ITEMS_PER_PAGE = 6;
 
 let allSoftwares = [];
 let filteredSoftwares = [];
+let allCategories = [];
 let currentPage = 1;
+
+// ================= LOAD DATA =================
 
 async function loadSoftwares() {
     try {
@@ -24,7 +26,19 @@ async function loadSoftwares() {
 
         const data = await response.json();
 
-        allSoftwares = data.filter(item => item.status === "published");
+        allCategories = Array.isArray(data.categories)
+            ? data.categories
+            : [];
+
+        allSoftwares = Array.isArray(data.software)
+            ? data.software
+            : Array.isArray(data)
+                ? data
+                : [];
+
+        allSoftwares = allSoftwares.filter(item =>
+            String(item.status || "").toLowerCase() === "active"
+        );
 
         loadCategories();
         applyFilters();
@@ -33,44 +47,78 @@ async function loadSoftwares() {
         softwareGrid.innerHTML = `
             <p>Unable to load software collection. Please refresh the page.</p>
         `;
+
         softwareCount.textContent = "Software data unavailable.";
-        console.error(error);
+
+        console.error("Software loading error:", error);
     }
 }
 
+// ================= CATEGORY =================
+
+function getCategoryName(categoryId) {
+    const category = allCategories.find(item =>
+        String(item.id) === String(categoryId)
+    );
+
+    return category ? category.name : "Software Solution";
+}
+
 function loadCategories() {
-    const categories = [...new Set(
-        allSoftwares.map(item => item.category).filter(Boolean)
-    )].sort();
+    softwareCategory.innerHTML = `
+        <option value="all">All Categories</option>
+    `;
 
-    softwareCategory.innerHTML = `<option value="all">All Categories</option>`;
+    allCategories.forEach(category => {
+        if (category.status &&
+            String(category.status).toLowerCase() !== "active") {
+            return;
+        }
 
-    categories.forEach(category => {
         const option = document.createElement("option");
-        option.value = category;
-        option.textContent = category;
+
+        option.value = category.id;
+        option.textContent = category.name;
+
         softwareCategory.appendChild(option);
     });
 }
+
+// ================= FILTER =================
 
 function applyFilters() {
     const searchText = softwareSearch.value.trim().toLowerCase();
     const selectedCategory = softwareCategory.value;
 
     filteredSoftwares = allSoftwares.filter(item => {
+        const categoryName = getCategoryName(item.category_id);
+
+        const content = item.content || {};
+
+        const technologies = Array.isArray(item.technologies)
+            ? item.technologies.map(tech =>
+                typeof tech === "object"
+                    ? tech.name || ""
+                    : tech
+            ).join(" ")
+            : "";
+
         const searchableText = [
             item.name,
-            item.category,
-            item.description,
-            item.meta,
-            ...(item.technologies || [])
+            item.id,
+            item.slug,
+            categoryName,
+            content.tagline,
+            content.short_description,
+            content.overview,
+            technologies
         ].join(" ").toLowerCase();
 
         const matchesSearch = searchableText.includes(searchText);
 
         const matchesCategory =
             selectedCategory === "all" ||
-            item.category === selectedCategory;
+            String(item.category_id) === selectedCategory;
 
         return matchesSearch && matchesCategory;
     });
@@ -79,11 +127,15 @@ function applyFilters() {
     renderSoftwares();
 }
 
+// ================= RENDER SOFTWARE =================
+
 function renderSoftwares() {
     const totalItems = filteredSoftwares.length;
+
     const totalPages = Math.ceil(totalItems / ITEMS_PER_PAGE);
 
     const start = (currentPage - 1) * ITEMS_PER_PAGE;
+
     const pageItems = filteredSoftwares.slice(
         start,
         start + ITEMS_PER_PAGE
@@ -100,29 +152,76 @@ function renderSoftwares() {
         return;
     }
 
-    softwareGrid.innerHTML = pageItems.map(item => `
-        <article class="portfolio-card">
+    softwareGrid.innerHTML = pageItems.map(item => {
+        const content = item.content || {};
 
-            <div class="portfolio-art ${escapeHTML(item.art_class || "")}">
-                <span>${escapeHTML(item.number || "")} / ${escapeHTML(item.meta || "")}</span>
-                <div class="art-symbol">${escapeHTML(item.symbol || "◇")}</div>
-                <b>${escapeHTML(item.art_title || item.name).replace(/\n/g, "<br>")}</b>
-            </div>
+        const categoryName = getCategoryName(item.category_id);
 
-            <div class="portfolio-info">
-                <span class="product-meta">${escapeHTML(item.meta || item.category)}</span>
-                <h3>${escapeHTML(item.name)}</h3>
-                <p>${escapeHTML(item.description)}</p>
-                <a href="demo-details.html?id=${encodeURIComponent(item.id)}" class="text-link">
-                    View details ↗
-                </a>
-            </div>
+        const description =
+            content.short_description ||
+            content.tagline ||
+            content.overview ||
+            "Explore this software solution and discover how it can improve your workflow.";
 
-        </article>
-    `).join("");
+        const thumbnail = item.thumbnail || "";
+
+        const softwareId = encodeURIComponent(item.id || "");
+
+        const imageContent = thumbnail
+            ? `
+                <img
+                    src="${escapeHTML(thumbnail)}"
+                    alt="${escapeHTML(item.name)}"
+                    loading="lazy"
+                    onerror="this.style.display='none'"
+                >
+            `
+            : `
+                <div class="software-art-placeholder">
+                    <span>A.</span>
+                </div>
+            `;
+
+        return `
+            <article class="portfolio-card">
+
+                <div class="portfolio-art">
+
+                    ${imageContent}
+
+                    <span class="software-card-category">
+                        ${escapeHTML(categoryName)}
+                    </span>
+
+                </div>
+
+                <div class="portfolio-info">
+
+                    <span class="product-meta">
+                        ${escapeHTML(categoryName)}
+                    </span>
+
+                    <h3>${escapeHTML(item.name)}</h3>
+
+                    <p>${escapeHTML(description)}</p>
+
+                    <a
+                        href="demo-details.html?id=${softwareId}"
+                        class="text-link"
+                    >
+                        View Details ↗
+                    </a>
+
+                </div>
+
+            </article>
+        `;
+    }).join("");
 
     renderPagination(totalPages);
 }
+
+// ================= PAGINATION =================
 
 function renderPagination(totalPages) {
     if (totalPages <= 1) {
@@ -130,33 +229,41 @@ function renderPagination(totalPages) {
         return;
     }
 
-    let buttons = "";
-
-    buttons += `
-        <button class="page-btn" data-page="${currentPage - 1}"
-            ${currentPage === 1 ? "disabled" : ""}>
+    let buttons = `
+        <button
+            class="page-btn"
+            data-page="${currentPage - 1}"
+            ${currentPage === 1 ? "disabled" : ""}
+        >
             ← Previous
         </button>
     `;
 
     for (let page = 1; page <= totalPages; page++) {
         buttons += `
-            <button class="page-btn ${page === currentPage ? "active" : ""}"
-                data-page="${page}">
+            <button
+                class="page-btn ${page === currentPage ? "active" : ""}"
+                data-page="${page}"
+            >
                 ${page}
             </button>
         `;
     }
 
     buttons += `
-        <button class="page-btn" data-page="${currentPage + 1}"
-            ${currentPage === totalPages ? "disabled" : ""}>
+        <button
+            class="page-btn"
+            data-page="${currentPage + 1}"
+            ${currentPage === totalPages ? "disabled" : ""}
+        >
             Next →
         </button>
     `;
 
     softwarePagination.innerHTML = buttons;
 }
+
+// ================= SECURITY =================
 
 function escapeHTML(value) {
     return String(value ?? "").replace(/[&<>"']/g, char => ({
@@ -168,7 +275,10 @@ function escapeHTML(value) {
     })[char]);
 }
 
+// ================= EVENTS =================
+
 softwareSearch.addEventListener("input", applyFilters);
+
 softwareCategory.addEventListener("change", applyFilters);
 
 softwarePagination.addEventListener("click", event => {
@@ -177,6 +287,7 @@ softwarePagination.addEventListener("click", event => {
     if (!button || button.disabled) return;
 
     currentPage = Number(button.dataset.page);
+
     renderSoftwares();
 
     document.querySelector(".section").scrollIntoView({
@@ -184,5 +295,7 @@ softwarePagination.addEventListener("click", event => {
         block: "start"
     });
 });
+
+// ================= START =================
 
 loadSoftwares();

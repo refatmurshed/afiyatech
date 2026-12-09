@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -116,7 +115,6 @@
                     <span class="visual-arrow">↗</span>
                 </div>
             </div>
-
         </div>
     </div>
 
@@ -137,7 +135,7 @@
     </div>
 </section>
 
-<!-- SOLUTIONS -->
+<!-- SOLUTIONS / DYNAMIC CATEGORIES -->
 <section class="section" id="solutions">
     <div class="container">
         <div class="section-heading">
@@ -151,60 +149,13 @@
             </p>
         </div>
 
-        <div class="solution-grid">
-            <a href="solutions.html" class="solution-card featured-solution">
-                <div class="card-number">01 / BUSINESS</div>
-                <div class="solution-icon">▦</div>
-                <h3>Business & ERP</h3>
-                <p>Connect operations, manage resources and make better business decisions.</p>
-                <span class="card-link">Explore solutions ↗</span>
-                <div class="card-decoration decoration-grid"></div>
-            </a>
-
-            <a href="solutions.html" class="solution-card">
-                <div class="card-number">02 / FINANCE</div>
-                <div class="solution-icon">◈</div>
-                <h3>Accounting & Finance</h3>
-                <p>Manage accounts, transactions, reporting and financial workflows.</p>
-                <span class="card-link">Explore solutions ↗</span>
-            </a>
-
-            <a href="solutions.html" class="solution-card">
-                <div class="card-number">03 / HEALTHCARE</div>
-                <div class="solution-icon">✚</div>
-                <h3>Healthcare</h3>
-                <p>Modern systems for hospitals, clinics, pharmacies and medical services.</p>
-                <span class="card-link">Explore solutions ↗</span>
-            </a>
-
-            <a href="solutions.html" class="solution-card">
-                <div class="card-number">04 / COMMERCE</div>
-                <div class="solution-icon">◇</div>
-                <h3>E-commerce</h3>
-                <p>Build digital commerce experiences and smarter retail operations.</p>
-                <span class="card-link">Explore solutions ↗</span>
-            </a>
-
-            <a href="solutions.html" class="solution-card">
-                <div class="card-number">05 / INTELLIGENCE</div>
-                <div class="solution-icon">✳</div>
-                <h3>AI & Automation</h3>
-                <p>Reduce repetitive work and bring intelligence into everyday processes.</p>
-                <span class="card-link">Explore solutions ↗</span>
-            </a>
-
-            <a href="solutions.html" class="solution-card">
-                <div class="card-number">06 / MORE</div>
-                <div class="solution-icon">＋</div>
-                <h3>Explore All Solutions</h3>
-                <p>Discover technology for different industries and business needs.</p>
-                <span class="card-link">View all categories ↗</span>
-            </a>
+        <div class="solution-grid" id="homeCategoryGrid">
+            <p>Loading categories...</p>
         </div>
     </div>
 </section>
 
-<!-- FEATURED SOFTWARE -->
+<!-- FEATURED SOFTWARE / DYNAMIC -->
 <section class="section featured-section">
     <div class="container">
         <div class="section-heading">
@@ -212,60 +163,11 @@
                 <span class="section-kicker">SELECTED PRODUCTS</span>
                 <h2>Solutions built to<br><span class="gradient-text">make an impact.</span></h2>
             </div>
-            <a href="portfolio.html" class="text-link">View all projects ↗</a>
+            <a href="softwares.html" class="text-link">View all software ↗</a>
         </div>
 
-        <div class="product-grid">
-            <article class="product-card">
-                <div class="product-visual product-visual-one">
-                    <div class="mock-window">
-                        <div class="mock-header"><span></span><span></span><span></span></div>
-                        <div class="mock-content">
-                            <div class="mock-sidebar"></div>
-                            <div class="mock-main">
-                                <div class="mock-title"></div>
-                                <div class="mock-stats"><i></i><i></i><i></i></div>
-                                <div class="mock-chart"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <span class="visual-tag">ERP / MANAGEMENT</span>
-                </div>
-                <div class="product-info">
-                    <div class="product-meta">BUSINESS SOFTWARE</div>
-                    <h3>Business Management System</h3>
-                    <p>A unified platform for managing business operations and resources.</p>
-                    <a href="demo-details.html" class="text-link">Explore product ↗</a>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-visual product-visual-two">
-                    <div class="health-symbol">✚</div>
-                    <div class="health-ring"></div>
-                    <span class="visual-tag">HEALTHCARE / HMS</span>
-                </div>
-                <div class="product-info">
-                    <div class="product-meta">HEALTHCARE</div>
-                    <h3>Hospital Management System</h3>
-                    <p>Streamline patient management, appointments and hospital workflows.</p>
-                    <a href="demo-details.html" class="text-link">Explore product ↗</a>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-visual product-visual-three">
-                    <div class="ai-orb">✳</div>
-                    <div class="ai-lines"></div>
-                    <span class="visual-tag">AI / AUTOMATION</span>
-                </div>
-                <div class="product-info">
-                    <div class="product-meta">ARTIFICIAL INTELLIGENCE</div>
-                    <h3>AI Business Assistant</h3>
-                    <p>Bring intelligent assistance and automation into business workflows.</p>
-                    <a href="demo-details.html" class="text-link">Explore product ↗</a>
-                </div>
-            </article>
+        <div class="product-grid" id="homeFeaturedGrid">
+            <p>Loading software...</p>
         </div>
     </div>
 </section>
@@ -399,6 +301,7 @@
                 <a href="index.html">Home</a>
                 <a href="solutions.html">Solutions</a>
                 <a href="services.html">Services</a>
+                <a href="softwares.html">Software</a>
                 <a href="portfolio.html">Portfolio</a>
             </div>
 
@@ -426,5 +329,198 @@
 </footer>
 
 <script src="js/main.js"></script>
+
+<!-- HOMEPAGE JSON DATA -->
+<script>
+document.addEventListener("DOMContentLoaded", async function () {
+
+    const categoryGrid = document.getElementById("homeCategoryGrid");
+    const featuredGrid = document.getElementById("homeFeaturedGrid");
+
+    function escapeHTML(value) {
+        return String(value ?? "").replace(/[&<>"']/g, function (char) {
+            return {
+                "&": "&amp;",
+                "<": "&lt;",
+                ">": "&gt;",
+                '"': "&quot;",
+                "'": "&#039;"
+            }[char];
+        });
+    }
+
+    function getDescription(item) {
+        return item.description ||
+            item.content?.short_description ||
+            item.short_description ||
+            "";
+    }
+
+    function getCategoryId(category) {
+        return category.id || category.category_id || "";
+    }
+
+    function getCategoryName(category) {
+        return category.name || category.title || "Category";
+    }
+
+    function getSoftwareCategory(software, categories) {
+        const category = categories.find(function (item) {
+            return getCategoryId(item) === software.category_id;
+        });
+
+        return category ? getCategoryName(category) : "Software";
+    }
+
+    function getSoftwareImage(software) {
+        return software.media?.thumbnail ||
+            software.thumbnail ||
+            "";
+    }
+
+    function getSoftwareDescription(software) {
+        return software.content?.short_description ||
+            software.short_description ||
+            software.content?.tagline ||
+            "";
+    }
+
+    try {
+        const response = await fetch("data/demos.json");
+
+        if (!response.ok) {
+            throw new Error("Could not load demos.json");
+        }
+
+        const data = await response.json();
+
+        const categories = Array.isArray(data.categories)
+            ? data.categories
+            : [];
+
+        const softwareList = Array.isArray(data.software)
+            ? data.software
+            : [];
+
+        const activeSoftware = softwareList.filter(function (software) {
+            return software.status === "active";
+        });
+
+        // CATEGORY CARDS
+        const activeCategories = categories.filter(function (category) {
+            return activeSoftware.some(function (software) {
+                return software.category_id === getCategoryId(category);
+            });
+        });
+
+        const categoryIcons = ["▦", "◈", "✚", "◇", "✳", "⌘", "＋"];
+
+        if (activeCategories.length) {
+            categoryGrid.innerHTML = activeCategories.slice(0, 6).map(function (category, index) {
+
+                const categoryId = getCategoryId(category);
+                const categoryName = getCategoryName(category);
+                const categoryDescription = category.description ||
+                    category.short_description ||
+                    "Explore software solutions in this category.";
+
+                const categorySlug = category.slug || categoryId;
+
+                return `
+                    <a href="softwares.html?category=${encodeURIComponent(categorySlug)}"
+                       class="solution-card ${index === 0 ? "featured-solution" : ""}">
+
+                        <div class="card-number">
+                            ${String(index + 1).padStart(2, "0")} / ${escapeHTML(categoryName.toUpperCase())}
+                        </div>
+
+                        <div class="solution-icon">
+                            ${escapeHTML(category.icon || categoryIcons[index % categoryIcons.length])}
+                        </div>
+
+                        <h3>${escapeHTML(categoryName)}</h3>
+
+                        <p>${escapeHTML(categoryDescription)}</p>
+
+                        <span class="card-link">Explore solutions ↗</span>
+
+                        ${index === 0 ? '<div class="card-decoration decoration-grid"></div>' : ""}
+                    </a>
+                `;
+            }).join("");
+        } else {
+            categoryGrid.innerHTML = "<p>No active categories available.</p>";
+        }
+
+        // FEATURED SOFTWARE
+        const featuredSoftware = activeSoftware
+            .filter(function (software) {
+                return software.featured === true;
+            })
+            .sort(function (a, b) {
+                return (a.priority || 999) - (b.priority || 999);
+            })
+            .slice(0, 3);
+
+        if (featuredSoftware.length) {
+            featuredGrid.innerHTML = featuredSoftware.map(function (software, index) {
+
+                const image = getSoftwareImage(software);
+                const name = software.name || "Software";
+                const description = getSoftwareDescription(software);
+                const categoryName = getSoftwareCategory(software, categories);
+                const softwareId = software.id;
+
+                const visualClass = [
+                    "product-visual-one",
+                    "product-visual-two",
+                    "product-visual-three"
+                ][index];
+
+                const visualContent = image
+                    ? `<img src="${escapeHTML(image)}" alt="${escapeHTML(name)}" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;">`
+                    : `<div class="ai-orb">${escapeHTML((name || "A").charAt(0))}</div>`;
+
+                return `
+                    <article class="product-card">
+
+                        <div class="product-visual ${visualClass}">
+                            ${visualContent}
+                            <span class="visual-tag">${escapeHTML(categoryName.toUpperCase())}</span>
+                        </div>
+
+                        <div class="product-info">
+                            <div class="product-meta">${escapeHTML(categoryName.toUpperCase())}</div>
+
+                            <h3>${escapeHTML(name)}</h3>
+
+                            <p>${escapeHTML(description)}</p>
+
+                            <a href="demo-details.html?id=${encodeURIComponent(softwareId)}"
+                               class="text-link">
+                                Explore product ↗
+                            </a>
+                        </div>
+
+                    </article>
+                `;
+            }).join("");
+        } else {
+            featuredGrid.innerHTML = "<p>No featured software available yet.</p>";
+        }
+
+    } catch (error) {
+        console.error("AfiyaTech JSON Error:", error);
+
+        categoryGrid.innerHTML =
+            "<p>Unable to load categories. Please check data/demos.json.</p>";
+
+        featuredGrid.innerHTML =
+            "<p>Unable to load software. Please check data/demos.json.</p>";
+    }
+
+});
+</script>
+
 </body>
 </html>

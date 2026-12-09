@@ -1,80 +1,429 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#0b1009"><title>Business Management System | AfiyaTech</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1009">
+
+    <title>Software Details | AfiyaTech</title>
+    <meta name="description" content="Explore AfiyaTech software solutions.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/product-detail.css">
 </head>
-<body>
-<header class="header" id="header"><div class="container nav-wrap">
-    <a href="index.html" class="logo"><span class="logo-mark">A</span><span>Afiya<span class="logo-light">Tech</span></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <nav class="nav" id="nav"><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="services.html">Services</a><a href="portfolio.html" class="active">Portfolio</a><a href="about.html">About Us</a><a href="contact.html" class="nav-cta">Let's Talk <span>↗</span></a></nav>
-</div></header>
 
-<main>
-<section class="inner-hero"><div class="container">
-    <span class="section-kicker">SOFTWARE DETAILS</span>
-    <h1>Business Management<br><span class="gradient-text">System.</span></h1>
-    <p>A connected digital platform designed to help businesses organize operations, manage resources and understand performance.</p>
-    <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="portfolio.html">Portfolio</a><span>/</span> Software Details</div>
-</div></section>
+<body class="product-detail-page">
 
-<section class="section"><div class="container detail-layout">
-    <div class="detail-main">
-        <div class="detail-preview">
-            <div class="preview-top"><span>AFIYATECH / BUSINESS PLATFORM</span><span class="preview-status">CONCEPT PREVIEW</span></div>
-            <div class="preview-dashboard">
-                <div class="preview-side"><span></span><span></span><span></span><span></span></div>
-                <div class="preview-content">
-                    <div class="preview-heading"></div>
-                    <div class="preview-stat-row"><i></i><i></i><i></i></div>
-                    <div class="preview-chart"></div>
-                    <div class="preview-bottom-row"><i></i><i></i></div>
-                </div>
+<header class="header" id="header">
+    <div class="container nav-wrap">
+
+        <a href="index.html" class="logo">
+            <span class="logo-mark">A</span>
+            <span>Afiya<span class="logo-light">Tech</span></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="index.html">Home</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="services.html">Services</a>
+            <a href="softwares.html">Software</a>
+            <a href="portfolio.html">Portfolio</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="nav-cta">Let's Talk <span>↗</span></a>
+        </nav>
+
+    </div>
+</header>
+
+
+<main id="productPage">
+
+    <!-- LOADING -->
+    <section class="product-loading" id="productLoading">
+        <div class="product-loader"></div>
+        <p>Preparing software details...</p>
+    </section>
+
+
+    <!-- PRODUCT CONTENT -->
+    <div id="productContent" hidden>
+
+        <!-- BREADCRUMB -->
+        <div class="product-breadcrumb-wrap">
+            <div class="container product-breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="softwares.html">Software</a>
+                <span>/</span>
+                <span id="productBreadcrumbName">Details</span>
             </div>
         </div>
 
-        <span class="section-kicker">OVERVIEW</span>
-        <h2 class="detail-heading">One platform. Better visibility. Smarter operations.</h2>
-        <p class="detail-paragraph">A business management platform can bring important activities together in one organized workspace. Instead of managing disconnected records and repetitive tasks, teams can work with structured information and clearer operational visibility.</p>
 
-        <h2 class="detail-subheading">Key capabilities</h2>
-        <div class="capability-grid">
-            <div class="capability"><span>01</span><b>Dashboard & Reporting</b><p>Get an overview of business activity and performance.</p></div>
-            <div class="capability"><span>02</span><b>Accounts & Transactions</b><p>Organize income, expenses and financial records.</p></div>
-            <div class="capability"><span>03</span><b>Inventory & Operations</b><p>Keep product and operational information organized.</p></div>
-            <div class="capability"><span>04</span><b>Customer Management</b><p>Maintain customer information and business relationships.</p></div>
-            <div class="capability"><span>05</span><b>Access Management</b><p>Structure access according to team responsibilities.</p></div>
-            <div class="capability"><span>06</span><b>Business Insights</b><p>Use organized records to support better decisions.</p></div>
-        </div>
+        <!-- HERO -->
+        <section class="product-hero">
+            <div class="product-hero-glow"></div>
 
-        <div class="detail-disclaimer">This page presents a sample product concept. Features and availability depend on the final project requirements.</div>
+            <div class="container product-hero-grid">
+
+                <div class="product-hero-content">
+
+                    <div class="product-meta">
+                        <span class="product-category" id="productCategory"></span>
+                        <span class="product-status" id="productStatus"></span>
+                    </div>
+
+                    <div class="product-id" id="productId"></div>
+
+                    <h1 id="productName"></h1>
+
+                    <p class="product-tagline" id="productTagline"></p>
+
+                    <p class="product-short-description" id="productShortDescription"></p>
+
+                    <div class="product-hero-actions">
+                        <a href="#productContact" class="btn btn-primary" id="primaryProductCTA">
+                            Get Started <span>↗</span>
+                        </a>
+
+                        <a href="#productOverview" class="btn btn-outline">
+                            Explore Features <span>↓</span>
+                        </a>
+                    </div>
+
+                    <div class="product-hero-trust">
+                        <span><i></i> Business-focused solutions</span>
+                        <span><i></i> Flexible implementation</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT VISUAL -->
+                <div class="product-hero-visual" id="productHeroVisual">
+
+                    <div class="product-visual-glow"></div>
+
+                    <div class="product-visual-window">
+
+                        <div class="product-window-top">
+                            <div class="window-dots">
+                                <i></i><i></i><i></i>
+                            </div>
+
+                            <span id="productVisualLabel">AFIYATECH SOFTWARE</span>
+
+                            <span class="window-live"><i></i> PREVIEW</span>
+                        </div>
+
+                        <div class="product-visual-image" id="productHeroImage">
+                            <div class="product-image-placeholder">
+                                <span class="placeholder-mark">A.</span>
+                                <span>Software Preview</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="product-floating-note" id="productFloatingNote">
+                        <span class="floating-note-icon">✦</span>
+                        <div>
+                            <strong>Built for your workflow</strong>
+                            <small>Smart digital solutions</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- QUICK INFO -->
+        <section class="product-highlights">
+            <div class="container">
+                <div class="product-highlights-grid" id="productHighlights"></div>
+            </div>
+        </section>
+
+
+        <!-- OVERVIEW -->
+        <section class="product-section" id="productOverview">
+            <div class="container product-overview-grid">
+
+                <div class="product-section-intro">
+                    <span class="product-eyebrow">01 / OVERVIEW</span>
+                    <h2>Technology that works around <span>your business.</span></h2>
+                </div>
+
+                <div class="product-overview-content">
+                    <p class="product-overview-lead" id="productOverviewText"></p>
+                    <div class="product-full-description" id="productFullDescription"></div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FEATURES -->
+        <section class="product-section product-features-section" id="productFeaturesSection">
+            <div class="container">
+
+                <div class="product-section-heading">
+                    <div>
+                        <span class="product-eyebrow">02 / CAPABILITIES</span>
+                        <h2>Everything you need.<br><span>In one solution.</span></h2>
+                    </div>
+
+                    <p>Powerful capabilities designed to simplify work, improve efficiency and give you better control.</p>
+                </div>
+
+                <div class="product-features-grid" id="productFeatures"></div>
+
+            </div>
+        </section>
+
+
+        <!-- MODULES -->
+        <section class="product-section product-modules-section" id="productModulesSection">
+            <div class="container">
+
+                <div class="product-section-heading">
+                    <div>
+                        <span class="product-eyebrow">03 / SYSTEM MODULES</span>
+                        <h2>A complete system.<br><span>Connected modules.</span></h2>
+                    </div>
+
+                    <p>Explore the functional modules that make this software work as one connected platform.</p>
+                </div>
+
+                <div class="product-modules-list" id="productModules"></div>
+
+            </div>
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="product-section product-gallery-section" id="productGallerySection" hidden>
+            <div class="container">
+
+                <div class="product-section-heading">
+                    <div>
+                        <span class="product-eyebrow">04 / PRODUCT SHOWCASE</span>
+                        <h2>See it <span>in action.</span></h2>
+                    </div>
+
+                    <p>A closer look at the interface, experience and key screens.</p>
+                </div>
+
+                <div class="product-gallery-grid" id="productGallery"></div>
+
+            </div>
+        </section>
+
+
+        <!-- TECHNOLOGY -->
+        <section class="product-section product-tech-section" id="productTechSection">
+            <div class="container product-tech-grid">
+
+                <div>
+                    <span class="product-eyebrow">05 / TECHNOLOGY</span>
+                    <h2>Built with the <span>right technology.</span></h2>
+                    <p>Modern technologies and flexible platforms to support your business needs.</p>
+                </div>
+
+                <div class="product-tech-content">
+
+                    <div class="product-tech-group" id="productTechnologiesGroup">
+                        <h3>Technologies</h3>
+                        <div class="product-tech-tags" id="productTechnologies"></div>
+                    </div>
+
+                    <div class="product-tech-group" id="productPlatformsGroup">
+                        <h3>Available Platforms</h3>
+                        <div class="product-tech-tags" id="productPlatforms"></div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PRICING -->
+        <section class="product-section product-pricing-section" id="productPricingSection">
+            <div class="container">
+
+                <div class="product-pricing-grid">
+
+                    <div class="product-pricing-intro">
+                        <span class="product-eyebrow">06 / INVESTMENT</span>
+                        <h2>The right solution.<br><span>The right value.</span></h2>
+                        <p id="productPricingNote"></p>
+                    </div>
+
+                    <div class="product-pricing-card" id="productPricingCard">
+
+                        <span class="pricing-label">SOFTWARE INVESTMENT</span>
+
+                        <div class="pricing-main" id="productPrice"></div>
+
+                        <p class="pricing-billing" id="productBilling"></p>
+
+                        <div class="pricing-divider"></div>
+
+                        <div class="pricing-includes" id="productPricingIncludes"></div>
+
+                        <a href="#productContact" class="btn btn-primary pricing-button">
+                            Discuss Pricing <span>↗</span>
+                        </a>
+
+                        <small class="pricing-footnote">Final pricing may depend on selected features and requirements.</small>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- REQUIREMENTS -->
+        <section class="product-section product-requirements-section" id="productRequirementsSection">
+            <div class="container">
+
+                <div class="product-section-heading">
+                    <div>
+                        <span class="product-eyebrow">07 / IMPLEMENTATION</span>
+                        <h2>Ready for <span>your environment.</span></h2>
+                    </div>
+                </div>
+
+                <div class="product-requirements-grid">
+
+                    <div class="product-requirement-card" id="productRequirements"></div>
+
+                    <div class="product-requirement-card" id="productTargetUsers"></div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- FINAL CTA -->
+        <section class="product-contact-section" id="productContact">
+            <div class="container">
+
+                <div class="product-contact-panel">
+
+                    <div class="product-contact-glow"></div>
+
+                    <div class="product-contact-content">
+                        <span class="product-eyebrow">LET'S BUILD SOMETHING BETTER</span>
+
+                        <h2>Ready to take your<br><span>business forward?</span></h2>
+
+                        <p id="productContactText">
+                            Tell us what you need. Let's discuss how this software can work for your business.
+                        </p>
+
+                        <div class="product-contact-actions">
+                            <a href="contact.html" class="btn btn-primary" id="productContactButton">
+                                Talk to AfiyaTech <span>↗</span>
+                            </a>
+
+                            <a href="softwares.html" class="product-back-link">
+                                Explore more software →
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="product-contact-mark">A.</div>
+
+                </div>
+
+            </div>
+        </section>
+
     </div>
 
-    <aside class="detail-sidebar">
-        <span class="section-kicker">PROJECT INFORMATION</span>
-        <h3>Business Management System</h3>
-        <div class="sidebar-field"><span>Category</span><b>Business Software</b></div>
-        <div class="sidebar-field"><span>Solution type</span><b>Custom Application</b></div>
-        <div class="sidebar-field"><span>Availability</span><b>Discuss your requirements</b></div>
-        <a href="contact.html" class="btn btn-primary sidebar-button">Request a Demo <span>↗</span></a>
-        <a href="contact.html" class="btn btn-outline sidebar-button">Discuss This Solution</a>
-    </aside>
-</div></section>
 
-<section class="cta-section"><div class="container"><div class="cta-panel"><span class="section-kicker">LOOKING FOR SOMETHING SIMILAR?</span><h2>Let's shape a solution<br><span class="gradient-text">around your business.</span></h2><p>Tell us what you need and let's discuss a solution that fits your workflow.</p><a href="contact.html" class="btn btn-primary">Talk to AfiyaTech <span>↗</span></a><span class="cta-decoration">A.</span></div></div></section>
+    <!-- NOT FOUND -->
+    <section class="product-not-found" id="productNotFound" hidden>
+        <div class="container">
+            <span class="product-eyebrow">SOFTWARE NOT FOUND</span>
+            <h1>This product is <span>unavailable.</span></h1>
+            <p>The software may have been removed or the requested link may be incorrect.</p>
+            <a href="softwares.html" class="btn btn-primary">Explore Software <span>↗</span></a>
+        </div>
+    </section>
+
 </main>
 
-<footer class="footer"><div class="container"><div class="footer-main">
-    <div class="footer-brand"><a href="index.html" class="logo"><span class="logo-mark">A</span><span>Afiya<span class="logo-light">Tech</span></span></a><p>Ideas to Intelligent Software.<br>Building meaningful digital experiences.</p><a href="mailto:afiyatech2000@gmail.com" class="footer-email">afiyatech2000@gmail.com</a></div>
-    <div class="footer-column"><h4>EXPLORE</h4><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a></div>
-    <div class="footer-column"><h4>COMPANY</h4><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="contact.html">Start a Project</a></div>
-    <div class="footer-column"><h4>OUR FOCUS</h4><span>Business Software</span><span>AI & Automation</span><span>Digital Solutions</span><span>Technology Consulting</span></div>
-</div><div class="footer-bottom"><span>© <span id="year"></span> AfiyaTech. All rights reserved.</span><span>Ideas to Intelligent Software.</span></div></div></footer>
+
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-mark">A</span>
+                    <span>Afiya<span class="logo-light">Tech</span></span>
+                </a>
+
+                <p>Ideas to Intelligent Software.<br>Building meaningful digital experiences.</p>
+
+                <a href="mailto:afiyatech2000@gmail.com" class="footer-email">
+                    afiyatech2000@gmail.com
+                </a>
+            </div>
+
+            <div class="footer-column">
+                <h4>EXPLORE</h4>
+                <a href="index.html">Home</a>
+                <a href="solutions.html">Solutions</a>
+                <a href="services.html">Services</a>
+                <a href="softwares.html">Software</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>COMPANY</h4>
+                <a href="about.html">About Us</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>OUR FOCUS</h4>
+                <span>Business Software</span>
+                <span>AI & Automation</span>
+                <span>Digital Solutions</span>
+                <span>Technology Consulting</span>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> AfiyaTech. All rights reserved.</span>
+            <span>Ideas to Intelligent Software.</span>
+        </div>
+
+    </div>
+</footer>
+
+
 <script src="js/main.js"></script>
+<script src="js/product-detail.js"></script>
+
 </body>
 </html>
